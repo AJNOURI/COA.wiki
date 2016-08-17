@@ -5,5 +5,5 @@ The following is a collection of exercices to get familiar with Openstack admini
 1. [Identity management](https://github.com/AJNOURI/Openstack-Foundation-Openstack-Certified-Administrator-Preparation/wiki/1.-Identity-management)
 2. [Compute](https://github.com/AJNOURI/Openstack-Foundation-Openstack-Certified-Administrator-Preparation/wiki/1.-Identity-management)
 3. [Glance](https://github.com/AJNOURI/Openstack-Foundation-Openstack-Certified-Administrator-Preparation/wiki/3.-Glance)
-
+8. [Orchestration](https://github.com/AJNOURI/COA/wiki/8.-Orchestration)
 
