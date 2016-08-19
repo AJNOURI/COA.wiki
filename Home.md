@@ -7,3 +7,14 @@ The following is a collection of exercices to get familiar with Openstack admini
 3. [Glance](https://github.com/AJNOURI/Openstack-Foundation-Openstack-Certified-Administrator-Preparation/wiki/3.-Glance)
 8. [Orchestration](https://github.com/AJNOURI/COA/wiki/8.-Orchestration)
 
+
+----------------
+
+#### Practice references
+* http://docs.openstack.org/  
+
+#### Exam references
+* https://www.openstack.org/coa/  
+* https://youtu.be/JGzDgnSex00  
+* https://youtu.be/EXckOKPtSZQ  
+* https://youtu.be/p2_Z8WCqkTU  
