@@ -1,4 +1,4 @@
-Welcome to the Openstack-Foundation-Openstack-Certified-Administrator-Preparation wiki!  
+# Welcome to the Openstack Foundation Openstack Certified Administrator Preparation wiki!  
 
 The following is a collection of exercices to get familiar with Openstack administration through the cli for the purpose of preparing for COA (Openstack Foundation Openstack Certified Administrator) exam:
 
