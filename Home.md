@@ -6,4 +6,5 @@ The following is a collection of exercices to get familiar with Openstack admini
 2. [Compute](https://github.com/AJNOURI/COA/wiki/02.-Compute)
 3. [Glance](https://github.com/AJNOURI/COA/wiki/03.-Glance)
 4. [Cinder](https://github.com/AJNOURI/COA/wiki/04.-Cinder)
-5. [Orchestration](https://github.com/AJNOURI/COA/wiki/08.-Orchestration)
+5. [Swift](https://github.com/AJNOURI/COA/wiki/05.-Swift)
+6. [Orchestration](https://github.com/AJNOURI/COA/wiki/06.-Orchestration)
